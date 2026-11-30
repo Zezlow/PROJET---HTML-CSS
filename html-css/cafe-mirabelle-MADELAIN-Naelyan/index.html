@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="css/style.css">
+        <!-- BEGIN - FONTS -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+        <!-- END - FONTS (Bordel) -->
+        <title>Café Mirabelle - Café de quartier, fait maison</title>
+    </head>
+    <body id="home">
+
+        <header id="header">
+            <a href="#main" class="lien-evitement">Aller au contenu</a>
+            <h3>Café Mirabelle</h3>
+            <nav aria-label="Menu principal">
+                <ul>            <!-- Boutons nav du header -->
+                    <li><a href="#home" class="nav-home">Accueil</a></li>
+                    <li><a href="#menu" class="nav-menu">La carte</a></li>
+                    <li><a href="#reservation" class="nav-reservation">Réserver</a></li>
+                    <li><a href="#info" class="nav-info">Infos pratiques</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main id="main">
+
+            <!-- BEGIN - PRESENTATION -->            
+            <section id="presentation">
+                <div class="presentation-content">
+                    <p class="hook">CAFÉ DE QUARTIER · FAIT MAISON</p>
+                    <h1>Un café, un gâteau,<br>et le temps de<br>souffler.</h1>
+                    <p>Pâtisseries du jour, boissons chaudes et petite restauration, tout au long de la semaine.</p>
+                    <div class="presentation-buttons">
+                        <!-- Boutons nav de presentation -->
+                        <a href="#reservation">Réserver une table</a>
+                        <a href="#menu">Voir la carte</a>
+                    </div>
+                </div>
+                <img src="images/hero-salle-1200.jpg" srcset="images/hero-salle-400.jpg 400w, images/hero-salle-800.jpg 800w, images/hero-salle-1200.jpg 1200w" sizes="(min-width: 48em) 45vw, calc(100vw - 2rem)" width="1200" height="750" alt="Salle du café">
+            </section>
+            <!-- END - PRESENTATION -->
+
+            <!-- BEGIN - HISTORY -->                        
+            <section id="history">
+                <div>
+                    <h2>Notre histoire</h2>
+                    <p>Le Café Mirabelle est né d'une envie simple : offrir un endroit<br>chaleureux où l'on se retrouve entre voisins.</p>
+                    <p>Nos gâteaux sont préparés chaque matin avec des produits de<br>saison. Nous aimons faire de chaque visite un petit moment de bonheur,<br>autour d'un bon café et de douceurs faites maison.<br>Ici, chacun est le bienvenu, pour une pause gourmande ou un instant de partage.</p>
+                </div>
+                <aside id="schedules">
+                    <h2>Horaires</h2>
+                    <div>
+                        <p class="sch_date">Lundi - vendredi</p>
+                            <p class="sch_hour">8h - 18h</p>
+                    </div>
+                    <div>
+                        <p class="sch_date">Samedi</p>
+                        <p class="sch_hour">9h - 19h</p>
+                    </div>
+                    <div>
+                        <p class="sch_date">Dimanche</p>
+                        <p class="sch_hour">9h - 13h</p>
+                    </div>
+                    <address class="badge">
+                        19 rue de Philibert<br>01000 Bourg-en-Bresse
+                    </address>
+                </aside>
+            </section>
+            <!-- END - HISTORY -->
+
+            <!-- BEGIN - TABLEAU MENU -->                                                
+            <section id="menu">
+                <h2>La carte</h2>
+
+                <table>
+                    <caption>
+                        Boissons et pâtisseries (exemple de prix)
+                    </caption>
+
+                    <thead>
+                        <tr>
+                            <th scope="col">Produit</th>
+                            <th scope="col">Catégorie</th>
+                            <th scope="col">Prix</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Espresso</td>
+                            <td>Boisson chaude</td>
+                            <td>2,00 €</td>
+                        </tr>
+                        <tr>
+                            <td>Chocolat chaud</td>
+                            <td>Boisson chaude</td>
+                            <td>3,50 €</td>
+                        </tr>
+                        <tr>
+                            <td>Tarte à la mirabelle</td>
+                            <td>Pâtisserie</td>
+                            <td>4,50 €</td>
+                        </tr>
+                        <tr>
+                            <td>Cookie maison</td>
+                            <td>Pâtisserie</td>
+                            <td>2,50 €</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+            <!-- END - TABLEAU MENU -->                                                
+
+            <!-- BEGIN - GALERIE -->                                                
+            <section id="galery">
+                <h2>Galerie</h2>
+                <ul>
+                    <li><img src="images/galerie-comptoir-800.jpg" srcset="images/galerie-comptoir-400.jpg 400w, images/galerie-comptoir-800.jpg 800w, images/galerie-comptoir-1200.jpg 1200w" sizes="(min-width: 48em) 30vw, (min-width: 40em) 45vw, 45vw" width="800" height="500" loading="lazy" alt="Le comptoir du café, la machine à espresso et les étagères"></li>
+                    <li><img src="images/galerie-terrasse-800.jpg" srcset="images/galerie-terrasse-400.jpg 400w, images/galerie-terrasse-800.jpg 800w, images/galerie-terrasse-1200.jpg 1200w" sizes="(min-width: 48em) 30vw, (min-width: 40em) 45vw, 45vw" width="800" height="500" loading="lazy" alt="La terrasse, avec deux chaises et une petite table ronde"></li>
+                    <li><img src="images/galerie-espresso-800.jpg" srcset="images/galerie-espresso-400.jpg 400w, images/galerie-espresso-800.jpg 800w, images/galerie-espresso-1200.jpg 1200w" sizes="(min-width: 48em) 30vw, (min-width: 40em) 45vw, 45vw" width="800" height="500" loading="lazy" alt="Un espresso dans une tasse blanche, sur une soucoupe"></li>
+                    <li><img src="images/galerie-chocolat-800.jpg" srcset="images/galerie-chocolat-400.jpg 400w, images/galerie-chocolat-800.jpg 800w, images/galerie-chocolat-1200.jpg 1200w" sizes="(min-width: 48em) 30vw, (min-width: 40em) 45vw, 45vw" width="800" height="500" loading="lazy" alt="Un chocolat chaud dans une tasse jaune, avec chantilly et guimauves"></li>
+                    <li><img src="images/galerie-cookies-800.jpg" srcset="images/galerie-cookies-400.jpg 400w, images/galerie-cookies-800.jpg 800w, images/galerie-cookies-1200.jpg 1200w" sizes="(min-width: 48em) 30vw, (min-width: 40em) 45vw, 45vw" width="800" height="500" loading="lazy" alt="Des cookies aux pépites de chocolat et un verre de lait"></li>
+                    <li><img src="images/galerie-tarte-800.jpg" srcset="images/galerie-tarte-400.jpg 400w, images/galerie-tarte-800.jpg 800w, images/galerie-tarte-1200.jpg 1200w" sizes="(min-width: 48em) 30vw, (min-width: 40em) 45vw, 45vw" width="800" height="500" loading="lazy" alt="Une tarte aux mirabelles dorées"></li>
+                </ul>       
+            </section>
+            <!-- END - GALERIE -->
+                                                
+            <!-- BEGIN - FORMULAIRE RESERVATION -->            
+            <section id="reservation">
+                <h2>Réserver une table</h2>
+                <p>Les champs marqués d'une étoile (*) sont obligatoires.</p>
+                <form action="#" method="post">
+                    <div class="form-field">
+                        <label for="nom">Votre nom *</label>
+                        <input
+                            type="text"
+                            id="nom"
+                            name="nom"
+                            placeholder="ex: M. Martin"
+                            autocomplete="name"
+                            required
+                        >
+                    </div>
+                    <div class="form-field">
+                        <label for="email">Votre adresse e-mail *</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="nom@exemple.com"
+                            autocomplete="email"
+                            required
+                        >
+                    </div>
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="date">Date *</label>
+                            <input type="date" id="date" name="date" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="personnes">Nombre de personnes *</label>
+                            <select id="personnes" name="personnes" required>
+                                <option value="">Choisir</option>
+                                <option value="2">2 personnes</option>
+                                <option value="4">4 personnes</option>
+                                <option value="6">6 personnes</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-field">
+                        <label for="commentaire">Message</label>
+                        <textarea
+                            id="commentaire"
+                            name="commentaire"
+                            rows="4"
+                        ></textarea>
+                    </div>
+                    <button type="submit">Envoyer la demande</button>
+                </form>
+            </section>
+            <!-- END - FORMULAIRE RESERVATION -->
+
+            <!-- BEGIN - AVIS -->
+            <section id="avis">
+                <div>
+                    <h2>Un mot à partager ?</h2>
+                    <p>
+                        Un café qui vous a plu, une pâtisserie préférée
+                        ou une suggestion pour notre carte ?
+                    </p>
+                    <p>
+                        Votre avis nous aide à faire vivre le Café Mirabelle
+                        et à rendre chaque visite encore plus agréable.
+                    </p>
+                </div>
+
+                <a href="avis.html">Donnez votre avis</a>
+            </section>
+            <!-- END - AVIS -->
+
+        </main>        
+        <footer id="footer">
+            <a href="" id="gotop" class="header" >↑ Retour en haut</a>
+            <section class="infooter_top">
+                <div>
+                    <h3>Café Mirabelle</h3>
+                    <p>Café de quartier, fait maison.</p>
+                    <img src="images/facade-800.jpg" srcset="images/facade-400.jpg 400w, images/facade-800.jpg 800w, images/facade-1200.jpg 1200w" sizes="(min-width: 48em) 45vw, calc(100vw - 2rem)" width="800" height="500" alt="Façade du café">
+                </div>
+
+                <!-- BEGIN - INFOS PRATIQUES -->                                              
+                <div>
+                    <article id="info">
+                        <h4>Infos pratiques</h4>
+                        <p>
+                            19 rue de Philibert<br>
+                            01000 Bourg-en-Bresse
+                        </p>
+                        <p>Téléphone : <a href="tel:+33474999999">[04 74 99 99 99] </a>   <br>    E-mail :<br><a href="mailto:cf.mirabelle@bourg-en-bresse.com">cf.mirabelle@bourg-en-bresse.com</a></p>
+                        <p  class="infoadd">
+                            Accès : bus ligne 12, arrêt « Place du Parc ».<br>
+                            Arceaux à vélo devant le café.
+                        </p>
+                    </article>
+                    <article>
+                        <h4>Horaires</h4>
+                        <div>
+                            <p class="sch_date">Lundi - vendredi</p>
+                            <p class="sch_hour">8h - 18h</p>
+                        </div>
+                        <div>
+                            <p class="sch_date">Samedi</p>
+                            <p class="sch_hour">9h - 19h</p>
+                        </div>
+                        <div>
+                            <p class="sch_date">Dimanche</p>
+                            <p class="sch_hour">9h - 13h</p>
+                        </div>
+                    </article>
+                    <article>
+                        <h4>Nous trouver</h4>
+                        <!-- Pour visiter la ville de Bourg-en-Bresse, maginifique préfecture de l'Ain, et recontrer ses 12 habitants -->
+                        <a href="https://www.google.com/maps/place/01000+Bourg-en-Bresse/@46.2027294,5.2263118,14z/data=!3m1!4b1!4m6!3m5!1s0x47f3522d15689311:0xc2e1d69735f38afb!8m2!3d46.2051675!4d5.2255007!16zL20vMDFuM2xj?entry=ttu&g_ep=EgoyMDI2MTAxMy4wIKXMDSoASAFQAw%3D%3D">
+                            <img src="images/plan-800.jpg" srcset="images/plan-400.jpg 400w, images/plan-800.jpg 800w, images/plan-1200.jpg 1200w" sizes="(min-width: 48em) 45vw, calc(100vw - 2rem)" width="800" height="500" alt="Plan d'accès au café">
+                        </a>
+                    </article>
+                </div>
+                <!-- END - INFOS PRATIQUES -->    
+                           
+            </section>
+            <div class="infooter_bottom">
+                <p>© 2026 Café Mirabelle</p>
+                <a href="mentions-legales.html">Mentions légales</a>
+                <a href="plan-site.html">Plan du site</a>
+            </div>
+        </footer>
+    </body>
+</html>

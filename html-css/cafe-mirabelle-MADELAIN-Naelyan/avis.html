@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="css/style.css">
+        <!-- BEGIN - FONTS -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+        <!-- END - FONTS (Bordel) -->
+        <title>Café Mirabelle - Avis</title>
+    </head>
+    <body id="home">
+        <header id="header">
+            <a href="#main" class="lien-evitement">Aller au contenu</a>
+            <h3>Café Mirabelle</h3>
+        </header>
+        <main class="avis-page">
+            <div class="avis-content">
+                <section>
+                    <h1>Donnez votre avis</h1>
+                    <p class="avis-intro">
+                        Votre avis compte pour nous !
+                        Partagez votre expérience et aidez-nous à améliorer
+                        votre café de quartier.
+                    </p>
+                    <p>
+                        Que vous veniez pour notre café du matin, une pause
+                        gourmande ou un moment entre amis, nous espérons que
+                        chaque visite vous apporte un peu de douceur.
+                    </p>
+                    <p>
+                        Vos remarques et suggestions nous aident à faire
+                        évoluer le Café Mirabelle tout en conservant ce qui
+                        fait son charme. Une boisson préférée, une idée pour
+                        notre carte ou simplement un petit mot ?
+                        Nous sommes à votre écoute !
+                    </p>
+                    <p>
+                        Merci de prendre quelques instants pour nous partager
+                        votre expérience.
+                    </p>
+                </section>
+                <form action="#" method="post">
+                    <fieldset>
+                        <legend>Comment évaluez-vous votre expérience ?</legend>
+                        <!-- J'aime les étoiles -->
+                        <div class="avis-stars">
+                            <input type="radio" id="note-5" name="note" value="5" required>
+                            <label for="note-5" title="5 étoiles">★</label>
+
+                            <input type="radio" id="note-4" name="note" value="4">
+                            <label for="note-4" title="4 étoiles">★</label>
+
+                            <input type="radio" id="note-3" name="note" value="3">
+                            <label for="note-3" title="3 étoiles">★</label>
+
+                            <input type="radio" id="note-2" name="note" value="2">
+                            <label for="note-2" title="2 étoiles">★</label>
+
+                            <input type="radio" id="note-1" name="note" value="1">
+                            <label for="note-1" title="1 étoile">★</label>
+                        </div>
+                    </fieldset>
+                    <p>
+                        <label for="nom">Votre nom (facultatif)</label><br>
+                        <input type="text" id="nom" name="nom" placeholder="ex: M. Martin" autocomplete="name">
+                    </p>
+                    <p>
+                        <label for="email">Votre adresse e-mail (facultatif)</label><br>
+                        <input type="email" id="email" name="email" placeholder="nom@exemple.com" autocomplete="email">
+                    </p>
+                    <p>
+                        <label for="message">Votre message</label><br>
+                        <textarea id="message" name="message" rows="6"
+                                placeholder="Partagez vos remarques ou suggestions..."
+                                required></textarea>
+                    </p>
+                    <button type="submit">Envoyer mon avis</button>
+                </form>
+            </div>
+            <a href="index.html">← Retour à l'accueil</a>
+        </main>
+        <footer id="footer">
+            <a href="" id="gotop" class="header" >↑ Retour en haut</a>
+            <section class="infooter_top">
+                <div>
+                    <h3>Café Mirabelle</h3>
+                    <p>Café de quartier, fait maison.</p>
+                    <img src="images/facade-800.jpg" srcset="images/facade-400.jpg 400w, images/facade-800.jpg 800w, images/facade-1200.jpg 1200w" sizes="(min-width: 48em) 45vw, calc(100vw - 2rem)" width="800" height="500" alt="Façade du café">
+                </div>
+
+                <!-- BEGIN - INFOS PRATIQUES -->                               
+                <div>
+                    <article id="info">
+                        <h4>Infos pratiques</h4>
+                        <p>
+                            19 rue de Philibert<br>
+                            01000 Bourg-en-Bresse
+                        </p>
+                        <p>Téléphone : <a href="tel:+33474999999">[04 74 99 99 99] </a>   <br>    E-mail :<br><a href="mailto:cf.mirabelle@bourg-en-bresse.com">cf.mirabelle@bourg-en-bresse.com</a></p>
+                        <p  class="infoadd">
+                            Accès : bus ligne 12, arrêt « Place du Parc ».<br>
+                            Arceaux à vélo devant le café.
+                        </p>
+                    </article>
+                    <article>
+                        <h4>Horaires</h4>
+                        <div>
+                            <p class="sch_date">Lundi - vendredi</p>
+                            <p class="sch_hour">8h - 18h</p>
+                        </div>
+                        <div>
+                            <p class="sch_date">Samedi</p>
+                            <p class="sch_hour">9h - 19h</p>
+                        </div>
+                        <div>
+                            <p class="sch_date">Dimanche</p>
+                            <p class="sch_hour">9h - 13h</p>
+                        </div>
+                    </article>
+                    <article>
+                        <h4>Nous trouver</h4>
+                        <!-- Pour visiter la ville de Bourg-en-Bresse, maginifique préfecture de l'Ain, et recontrer ses 12 habitants -->
+                        <a href="https://www.google.com/maps/place/01000+Bourg-en-Bresse/@46.2027294,5.2263118,14z/data=!3m1!4b1!4m6!3m5!1s0x47f3522d15689311:0xc2e1d69735f38afb!8m2!3d46.2051675!4d5.2255007!16zL20vMDFuM2xj?entry=ttu&g_ep=EgoyMDI2MTAxMy4wIKXMDSoASAFQAw%3D%3D">
+                            <img src="images/plan-800.jpg" srcset="images/plan-400.jpg 400w, images/plan-800.jpg 800w, images/plan-1200.jpg 1200w" sizes="(min-width: 48em) 45vw, calc(100vw - 2rem)" width="800" height="500" alt="Plan d'accès au café">
+                        </a>
+                    </article>
+                </div>
+                <!-- END - INFOS PRATIQUES -->                               
+
+            </section>
+            <div class="infooter_bottom">
+                <p>© 2026 Café Mirabelle</p>
+                <a href="mentions-legales.html">Mentions légales</a>
+                <a href="plan-site.html">Plan du site</a>
+            </div>
+        </footer>
+    </body>
+</html>

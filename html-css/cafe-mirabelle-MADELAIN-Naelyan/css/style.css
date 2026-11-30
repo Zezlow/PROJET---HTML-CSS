@@ -1,0 +1,1311 @@
+
+/* ########################################
+   BASE
+   ######################################## */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+:root {
+    --green-dark: #1f3d2e;
+    --green: #2f5d46;
+    --sage: #eef2ec;
+    --sage-light: #dfe9e0;
+    --white: #ffffff;
+    --text: #1d2a22;
+    --text-secondary: #4d5f53;
+    --border: #cfd9cf;
+    --input-border: #7d9283;
+    --mustard: #e0a82e;
+    --mustard-light: #f0c766;
+    --footer-text: #b9c8bb;
+    --footer-border: #35604a;
+}
+
+html {
+    font-family: "Nunito Sans", system-ui, "Segoe UI", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--text);
+    background-color: var(--sage);
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+}
+
+body {
+    margin: 0;
+    background-color: var(--white);
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    margin-top: 0;
+    font-family: "Bricolage Grotesque", system-ui, sans-serif;
+    font-weight: 800;
+    line-height: 1.2;
+    color: var(--green-dark);
+}
+
+h1 {
+    font-size: clamp(2rem, 4vw, 3.375rem);
+}
+
+h2 {
+    font-size: clamp(1.75rem, 3vw, 2.25rem);
+}
+
+h3,
+h4 {
+    font-size: 1.25rem;
+}
+
+p {
+    margin: 0 0 1rem;
+}
+
+a {
+    color: var(--green);
+}
+
+a:hover {
+    color: var(--green-dark);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+    outline: 3px solid var(--mustard);
+    outline-offset: 3px;
+}
+
+
+/* ########################################
+   LIEN D'EVITEMENT
+   ######################################## */
+
+#header > .lien-evitement {
+    position: absolute;
+    top: 0.5rem;
+    left: 50%;
+    z-index: 1001;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 0.75rem 1rem;
+    transform: translate(-50%, -150%);
+
+    border-radius: 0.25rem;
+    background-color: var(--white);
+    color: var(--green-dark);
+    font-weight: 700;
+}
+
+#header > .lien-evitement:focus-visible {
+    transform: translate(-50%, 0);
+}
+
+
+/* ########################################
+   HEADER / NAV
+   ######################################## */
+
+#header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+
+    padding: 1rem;
+
+    border-bottom: 1px solid var(--border);
+
+    background-color: var(--white);
+    color: var(--green-dark);
+}
+
+#header h1,
+#header h3 {
+    margin: 0;
+    color: var(--green-dark);
+    font-size: 1.25rem;
+    line-height: 1.2;
+}
+
+#header nav {
+    width: 100%;
+    max-width: 100%;
+}
+
+#header nav ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.5rem;
+
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+}
+
+#header nav li {
+    min-width: 0;
+    margin: 0;
+}
+
+#header nav li:nth-child(3) {
+    order: 4;
+}
+
+#header nav li:nth-child(4) {
+    order: 3;
+}
+
+#header nav a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 2.5rem;
+    padding: 0.5rem;
+
+    border: 1px solid var(--border);
+    border-radius: 0.35rem;
+
+    color: var(--text);
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+
+    overflow-wrap: anywhere;
+}
+
+#header nav a:hover {
+    background-color: var(--sage);
+    color: var(--green-dark);
+}
+
+/* Pour que header reste visible sur tt la page */
+
+body:not(:has(:target)) #header nav a[href="#home"],
+body:has(#home:target) #header nav a[href="#home"],
+body:has(#menu:target) #header nav a[href="#menu"],
+body:has(#reservation:target) #header nav a[href="#reservation"],
+body:has(#info:target) #header nav a[href="#info"] {
+    background-color: var(--sage);
+    border-color: var(--border);
+}
+
+
+/* ########################################
+   MAIN
+   ######################################## */
+
+#main {
+    width: 100%;
+    margin: 0;
+}
+
+#main > section {
+    width: 100%;
+    margin: 0;
+    padding: 2.5rem 1rem;
+}
+
+#main > section > h2 {
+    margin-bottom: 0.75rem;
+}
+
+
+/* ########################################
+   PRESENTATION
+   ######################################## */
+
+#presentation {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+
+    padding: 0 !important;
+
+    background-color: var(--green-dark);
+    color: var(--white);
+}
+
+#presentation .presentation-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+
+    min-width: 0;
+    padding: 2.5rem 1rem;
+}
+
+#presentation .hook {
+    margin: 0;
+
+    color: var(--mustard-light);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+#presentation h1 {
+    margin: 0;
+
+    color: var(--white);
+    font-size: clamp(2rem, 7vw, 3.375rem);
+    overflow-wrap: break-word;
+}
+
+#presentation .presentation-content > p:not(.hook) {
+    margin: 0;
+    color: var(--sage-light);
+}
+
+#presentation .presentation-buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.75rem;
+
+    width: 100%;
+    margin-top: 0.5rem;
+}
+
+#presentation .presentation-buttons a {
+    display: block;
+    width: 100%;
+    padding: 0.7rem 1rem;
+
+    border: 2px solid var(--mustard);
+    border-radius: 999px;
+
+    background-color: var(--mustard);
+    color: var(--green-dark);
+
+    font-size: 0.9rem;
+    font-weight: 700;
+    line-height: 1.4;
+    text-align: center;
+    text-decoration: none;
+}
+
+#presentation .presentation-buttons a:hover {
+    border-color: var(--mustard-light);
+    background-color: var(--mustard-light);
+}
+
+#presentation .presentation-buttons a:nth-of-type(2) {
+    border-color: var(--sage-light);
+    background-color: transparent;
+    color: var(--white);
+}
+
+#presentation .presentation-buttons a:nth-of-type(2):hover {
+    background-color: var(--sage-light);
+    color: var(--green-dark);
+}
+
+#presentation > img {
+    width: 100%;
+    max-width: none;
+    aspect-ratio: 8 / 5;
+    height: auto;
+    margin: 0;
+
+    border-radius: 0;
+
+    background-color: #b8c8bb;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+/* ########################################
+   HISTORY
+   ######################################## */
+
+#history {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+    gap: 1.5rem;
+
+    background-color: var(--sage);
+}
+
+#history > div {
+    min-width: 0;
+}
+
+#history h2 {
+    margin-bottom: 0.75rem;
+}
+
+#history p {
+    margin-bottom: 1rem;
+}
+
+#history aside {
+    min-width: 0;
+    padding: 1.25rem;
+
+    border: 1px solid var(--border);
+    border-radius: 0.75rem;
+
+    background-color: var(--white);
+}
+
+#history aside h2 {
+    margin-bottom: 0.75rem;
+}
+
+#history aside div,
+#footer article div {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+
+    padding: 0.35rem 0;
+
+    border-bottom: 1px solid var(--border);
+}
+
+#history aside .sch_date,
+#footer .sch_date {
+    margin-bottom: 0;
+    color: var(--text-secondary);
+}
+
+#history aside .sch_hour,
+#footer .sch_hour {
+    margin-bottom: 0;
+
+    font-weight: 700;
+    text-align: right;
+    white-space: nowrap;
+}
+
+#history .badge {
+    display: block;
+    margin-top: 1rem;
+    padding: 0;
+
+    border: 0;
+    background: none;
+
+    font-style: normal;
+}
+
+
+/* ########################################
+   MENU
+   ######################################## */
+
+#menu {
+    background-color: var(--white);
+}
+
+#menu h2 {
+    margin-bottom: 0.5rem;
+}
+
+#menu table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: auto;
+
+    background-color: var(--white);
+    font-size: 0.9rem;
+}
+
+#menu caption {
+    padding: 0.5rem 0;
+
+    color: var(--text-secondary);
+    text-align: left;
+}
+
+#menu th,
+#menu td {
+    padding: 0.65rem 0.5rem;
+
+    border: 1px solid var(--border);
+    text-align: left;
+
+    overflow-wrap: break-word;
+}
+
+#menu thead {
+    background-color: var(--sage-light);
+    color: var(--green-dark);
+}
+
+#menu th {
+    font-weight: 700;
+}
+
+#menu td:last-child,
+#menu th:last-child {
+    text-align: right;
+    white-space: nowrap;
+}
+
+
+/* ########################################
+   GALERY
+   ######################################## */
+
+#galery {
+    background-color: var(--sage);
+}
+
+#galery ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+}
+
+#galery li {
+    min-width: 0;
+    margin: 0;
+}
+
+#galery img {
+    width: 100%;
+    aspect-ratio: 8 / 5;
+    height: auto;
+
+    border-radius: 0.5rem;
+
+    object-fit: cover;
+}
+
+
+/* ########################################
+   RESERVATION
+   ######################################## */
+
+#reservation {
+    background-color: var(--white);
+}
+
+#reservation h2 {
+    margin-bottom: 0.5rem;
+}
+
+#reservation > p {
+    color: var(--text-secondary);
+}
+
+#reservation form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+    width: 100%;
+    max-width: 36rem;
+    margin: 1rem 0 0;
+}
+
+#reservation .form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+
+    min-width: 0;
+}
+
+#reservation .form-row {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+#reservation label {
+    color: var(--text);
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+#reservation input,
+#reservation textarea,
+#reservation select {
+    width: 100%;
+    min-width: 0;
+    min-height: 2.75rem;
+    padding: 0.65rem;
+
+    border: 1px solid var(--input-border);
+    border-radius: 0.3rem;
+
+    background-color: var(--white);
+    color: var(--text);
+
+    font: inherit;
+}
+
+#reservation textarea {
+    min-height: 6rem;
+    resize: vertical;
+}
+
+#reservation button {
+    align-self: stretch;
+
+    padding: 0.75rem 1.2rem;
+
+    border: 0;
+    border-radius: 999px;
+
+    background-color: var(--green);
+    color: var(--white);
+
+    font: inherit;
+    font-size: 0.9rem;
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+#reservation button:hover {
+    background-color: var(--green-dark);
+}
+
+/* ########################################
+   AVIS
+   ######################################## */
+
+#avis {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: center;
+    gap: 1.5rem;
+
+    background-color: var(--sage);
+}
+
+#avis h2 {
+    margin-bottom: 0.75rem;
+}
+
+#avis p {
+    max-width: 40rem;
+    color: var(--text-secondary);
+}
+
+#avis a {
+    display: inline-block;
+    justify-self: start;
+    padding: 0.75rem 1.25rem;
+
+    border: 2px solid var(--mustard);
+    border-radius: 999px;
+
+    background-color: var(--mustard);
+    color: var(--green-dark);
+
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease;
+}
+
+#avis a:hover {
+    border-color: var(--mustard-light);
+    background-color: var(--mustard-light);
+    color: var(--green-dark);
+}
+
+/* ########################################
+   FOOTER
+   ######################################## */
+
+#footer {
+    position: relative;
+
+    width: 100%;
+    margin-top: 0;
+    padding: 2.5rem 1rem 1rem;
+
+    background-color: var(--green-dark);
+    color: var(--footer-text);
+}
+
+#footer h1,
+#footer h2,
+#footer h3 {
+    color: var(--white);
+    font-size: 1.25rem;
+}
+
+#footer h4 {
+    margin-bottom: 0.75rem;
+    color: var(--mustard-light);
+    font-size: 1.125rem;
+}
+
+#footer p {
+    color: var(--footer-text);
+}
+
+#footer a {
+    color: var(--mustard-light);
+}
+
+#footer a:hover {
+    color: var(--white);
+}
+
+#footer img {
+    width: 100%;
+    max-width: none;
+    aspect-ratio: 8 / 5;
+    height: auto;
+    margin: 0;
+
+    border-radius: 0.5rem;
+
+    object-fit: cover;
+}
+
+#footer #gotop {
+    position: absolute;
+    top: -1.75rem;
+    right: 1rem;
+    z-index: 10;
+
+    display: block;
+    width: fit-content;
+    max-width: calc(100% - 2rem);
+    margin: 0;
+    padding: 0.5rem 0.75rem;
+
+    border-radius: 0.5rem 0.5rem 0 0;
+
+    background-color: var(--green-dark);
+    color: var(--mustard-light);
+
+    font-size: 0.875rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+/* FOOTER TOP */
+
+#footer .infooter_top {
+    position: relative;
+
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+
+    width: 100%;
+    margin: 0;
+    padding-bottom: 1.5rem;
+}
+
+#footer .infooter_top::after {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+
+    width: 100vw;
+    height: 1px;
+
+    transform: translateX(-50%);
+
+    background-color: var(--footer-border);
+    content: "";
+}
+
+#footer .infooter_top > * {
+    min-width: 0;
+    margin: 0;
+}
+
+#footer .infooter_top > div:first-child h3 {
+    margin-bottom: 0.5rem;
+}
+
+#footer .infooter_top > div:first-child p {
+    margin-bottom: 1rem;
+}
+
+#footer article {
+    min-width: 0;
+}
+
+#footer article div {
+    border-bottom-color: var(--footer-border);
+}
+
+#footer article .sch_date,
+#footer article .sch_hour {
+    color: var(--footer-text);
+}
+
+#footer .infoadd {
+    color: var(--footer-text);
+}
+
+/* FOOTER BOTTOM */
+
+#footer .infooter_bottom {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+
+    padding-top: 1rem;
+}
+
+#footer .infooter_bottom p {
+    margin: 0;
+}
+
+
+/* ########################################
+   MENTIONS LEGALES HTML
+   ######################################## */
+
+body > main:not(#main) {
+    width: 100%;
+    margin: 0;
+    padding: 2.5rem 1rem;
+
+    background-color: var(--white);
+}
+
+body > main:not(#main) h1 {
+    margin-bottom: 1.5rem;
+}
+
+body > main:not(#main) p {
+    max-width: 45rem;
+}
+
+body > main:not(#main) > a {
+    display: inline-block;
+    margin-top: 1rem;
+}
+
+/* ########################################
+   AVIS HTML
+   ######################################## */
+
+.avis-page > h1 {
+    margin-bottom: 1rem;
+}
+
+.avis-page > p {
+    max-width: 42rem;
+    color: var(--text-secondary);
+}
+
+.avis-page form {
+    max-width: 36rem;
+    margin-top: 2rem;
+    padding: 1.5rem;
+
+    border: 1px solid var(--border);
+    border-radius: 1rem;
+
+    background-color: var(--sage);
+}
+
+.avis-page fieldset {
+    margin: 0 0 1.5rem;
+    padding: 0;
+    border: 0;
+}
+
+.avis-page legend,
+.avis-page label {
+    color: var(--green-dark);
+    font-weight: 700;
+}
+
+.avis-page .avis-stars {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+    gap: 0.25rem;
+}
+
+.avis-page .avis-stars input {
+    position: absolute;
+    opacity: 0;
+}
+
+.avis-page .avis-stars label {
+    color: #b7b7b7;
+    font-size: 2.5rem;
+    cursor: pointer;
+}
+
+.avis-page .avis-stars label:hover,
+.avis-page .avis-stars label:hover ~ label,
+.avis-page .avis-stars input:checked ~ label {
+    color: var(--mustard);
+}
+
+.avis-page .avis-stars input:focus-visible + label {
+    outline: 3px solid var(--mustard);
+    outline-offset: 3px;
+}
+
+.avis-page form p {
+    margin-bottom: 1.25rem;
+}
+
+.avis-page form input:not([type="radio"]),
+.avis-page form textarea {
+    width: 100%;
+    padding: 0.75rem;
+
+    border: 1px solid var(--input-border);
+    border-radius: 0.4rem;
+
+    background-color: var(--white);
+    color: var(--text);
+    font: inherit;
+}
+
+.avis-page form textarea {
+    resize: vertical;
+}
+
+.avis-page form button {
+    padding: 0.75rem 1.4rem;
+
+    border: 0;
+    border-radius: 999px;
+
+    background-color: var(--green);
+    color: var(--white);
+
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.avis-page form button:hover {
+    background-color: var(--green-dark);
+}
+
+.avis-page > a {
+    display: inline-block;
+    margin-top: 1.5rem;
+}
+
+.avis-page .avis-content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+    align-items: start;
+}
+
+.avis-page .avis-intro {
+    margin-bottom: 1.5rem;
+    color: var(--green-dark);
+    font-size: 1.2rem;
+    font-weight: 600;
+    line-height: 1.7;
+}
+
+.avis-page .avis-content section > p:not(.avis-intro) {
+    max-width: 38rem;
+    color: var(--text-secondary);
+}
+
+.avis-page .avis-content form {
+    margin-top: 0;
+}
+
+@media (min-width: 48em) {
+    .avis-page .avis-content {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+        gap: 3rem;
+    }
+
+    .avis-page .avis-intro {
+        font-size: 1.3rem;
+    }
+}
+@media (max-width: 30em) {
+    .avis-page form {
+        padding: 1rem;
+    }
+}
+
+/* ########################################
+   RESPONSIVE
+   ######################################## */
+
+/* ECRANS GRANDS */
+
+@media (min-width: 48em) {
+
+    #header {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1.5rem;
+
+        min-height: 5rem;
+        padding: 0 4%;
+    }
+
+    #header h1,
+    #header h3 {
+        flex-shrink: 0;
+    }
+
+    #header nav {
+        align-self: stretch;
+        width: auto;
+    }
+
+    #header nav ul {
+        display: flex;
+        flex-wrap: nowrap;
+        align-items: stretch;
+        gap: 0.25rem;
+
+        height: 100%;
+    }
+
+    #header nav li {
+        display: flex;
+        align-items: stretch;
+    }
+
+    #header nav li:nth-child(3),
+    #header nav li:nth-child(4) {
+        order: initial;
+    }
+
+    #header nav a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        min-height: 5rem;
+        padding: 0 0.8rem;
+
+        border: 0;
+        border-bottom: 4px solid transparent;
+        border-radius: 0;
+
+        font-size: 0.9rem;
+        white-space: nowrap;
+
+        transition:
+            background-color 0.2s ease,
+            border-color 0.2s ease;
+    }
+
+    #header nav a:hover {
+        background-color: var(--sage);
+    }
+
+    #header nav a[href="#home"],
+    #header nav a[href="#menu"],
+    #header nav a[href="#reservation"],
+    #header nav a[href="#info"] {
+        background-color: transparent;
+    }
+
+    body:not(:has(:target)) #header nav a[href="#home"],
+    body:has(#home:target) #header nav a[href="#home"],
+    body:has(#menu:target) #header nav a[href="#menu"],
+    body:has(#reservation:target) #header nav a[href="#reservation"],
+    body:has(#info:target) #header nav a[href="#info"] {
+        border-bottom-color: var(--mustard);
+    }
+
+    #main > section {
+        padding: 3rem 4%;
+    }
+
+    #presentation {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        align-items: stretch;
+        gap: 2rem;
+
+        padding: 3rem 4% !important;
+    }
+
+    #presentation .presentation-content {
+        justify-content: center;
+        gap: 1rem;
+
+        padding: 0;
+    }
+
+    #presentation h1 {
+        font-size: clamp(2.125rem, 4vw, 3.375rem);
+    }
+
+    #presentation .presentation-buttons {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        width: auto;
+    }
+
+    #presentation .presentation-buttons a {
+        width: auto;
+        padding: 0.65rem 1.2rem;
+    }
+
+    #presentation > img {
+        width: 100%;
+        height: 100%;
+        min-height: 0;
+        aspect-ratio: 8 / 5;
+
+        border-radius: 0;
+        object-fit: cover;
+    }
+
+    #history {
+        grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+        align-items: center;
+        gap: 3rem;
+    }
+
+    #history aside {
+        width: 100%;
+        margin: 0;
+        padding: 1.5rem;
+    }
+
+    #menu table {
+        font-size: 0.95rem;
+    }
+
+    #menu th,
+    #menu td {
+        padding: 0.65rem;
+    }
+
+    #galery ul {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1rem;
+    }
+
+    #reservation {
+        padding-right: 4%;
+        padding-left: 4%;
+    }
+
+    #reservation > h2,
+    #reservation > p,
+    #reservation > form {
+        width: 100%;
+        max-width: 48rem;
+        margin-right: auto;
+        margin-left: auto;
+    }
+
+    #reservation form {
+        margin-top: 1rem;
+    }
+
+    #avis {
+        grid-template-columns: minmax(0, 48rem);
+        justify-content: center;
+        gap: 1.5rem;
+        padding-right: 4%;
+        padding-left: 4%;
+    }
+
+    #avis > div,
+    #avis > a {
+        min-width: 0;
+    }
+
+    #avis a {
+        justify-self: start;
+    }
+
+    #reservation .form-row {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1rem;
+    }
+
+    #reservation button {
+        align-self: flex-start;
+        width: auto;
+    }
+
+    #footer {
+        padding: 2.5rem 4% 1rem;
+    }
+
+    #footer #gotop {
+        right: 4%;
+    }
+
+    #footer .infooter_top {
+        display: flex;
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 2rem;
+    }
+
+    #footer .infooter_top > div:first-child {
+        display: flex;
+        flex: 1 1 0;
+        flex-direction: column;
+
+        min-width: 0;
+    }
+
+    #footer .infooter_top > div:last-child {
+        display: flex;
+        flex: 3 1 0;
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 1.5rem;
+
+        min-width: 0;
+    }
+
+    #footer article {
+        flex: 1 1 0;
+        min-width: 0;
+    }
+
+    #footer .infooter_bottom {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 0.5rem 1.5rem;
+    }
+
+    #footer .infooter_bottom p {
+        margin-right: auto;
+    }
+
+    body > main:not(#main) {
+        padding: 3rem 4%;
+    }
+}
+
+
+/* ECRANS MOYENS */
+
+
+@media (min-width: 48em) and (max-width: 65em) {
+
+    #header {
+        gap: 0.75rem;
+    }
+
+    #header nav a {
+        padding-right: 0.55rem;
+        padding-left: 0.55rem;
+        font-size: 0.85rem;
+    }
+
+    #presentation {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+        gap: 1.5rem;
+    }
+
+    #footer .infooter_top {
+        gap: 1.25rem;
+    }
+
+    #footer .infooter_top > div:last-child {
+        gap: 1rem;
+    }
+}
+
+
+/* ECRANS PETITS */
+
+
+@media (max-width: 30em) {
+
+    #header {
+        padding: 0.875rem 1rem;
+    }
+
+    #header nav a {
+        padding: 0.45rem 0.25rem;
+        font-size: 0.8rem;
+    }
+
+    #main > section {
+        padding: 2rem 1rem;
+    }
+
+    #presentation .presentation-content {
+        padding: 2rem 1rem;
+    }
+
+    #presentation h1 {
+        font-size: 2rem;
+    }
+
+    #menu table {
+        font-size: 0.85rem;
+    }
+
+    #menu th,
+    #menu td {
+        padding: 0.55rem 0.35rem;
+    }
+
+    #menu th:nth-child(2),
+    #menu td:nth-child(2) {
+        display: none;
+    }
+
+    #galery ul {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.75rem;
+    }
+
+    #footer .infooter_bottom {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
